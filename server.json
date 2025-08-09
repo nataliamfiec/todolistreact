@@ -1,0 +1,36 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "208",
+      "marca": "Peugeot",
+      "preco": 50
+    },
+    {
+      "id": 2,
+      "nome": "i30",
+      "marca": "Hyundai",
+      "preco": 45
+    },
+    {
+      "id": 3,
+      "nome": "s10",
+      "marca": "Chevrolet",
+      "preco": 110
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "c397",
+      "nome": "Camila",
+      "email": "camila@email.com",
+      "password": "senha123"
+    },
+    {
+      "id": "4fa6",
+      "nome": "Amanda",
+      "email": "Amanda@email.com",
+      "password": "root"
+    }
+  ]
+}
